@@ -145,4 +145,4 @@ func submit_score_on_level_completed() -> void:
 
 # Advanced Challenges
 
-GX.Games API allows you to implement more functionality inside your game: to get the current global and personal scores, create leaderboards, indicate profile information (like user's name or avatar) etc. Refer to [GxGames API](https://github.com/opera-gaming/opera-godot-sdk-4/wiki/GxGames-API) for more details.
+GX.Games API allows you to implement more functionality inside your game: to get the current global and personal scores, create leaderboards, indicate profile information (like user's name or avatar) etc. Refer to [GxGames API](https://generated-docs.gx.games/godot/) for more details.
