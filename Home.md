@@ -6,11 +6,11 @@ The plugin is written for Godot 4.3 dev 5 Standard. Note that the .NET version o
 
 You need to install Godot version 4.3 dev 5 or higher. Here is the link to download Godot 4.3 dev 5: https://godotengine.org/download/archive/4.3-dev5/. Note that you need "Standard" version, not ".NET":
 
-![image](https://github.com/opera-gaming/opera-godot-sdk-4/assets/93122583/19f0fdc2-a596-4b37-9066-e2a92b0bb5d6)
+![322467001-19f0fdc2-a596-4b37-9066-e2a92b0bb5d6](https://github.com/user-attachments/assets/4bb17b01-0a5e-4d2b-b928-6018639e101f)
 
 Install and open Godot. Go to "Editor -> Manage Export Templates". Keep the default settings and click "Download and Install":
 
-![image](https://github.com/opera-gaming/opera-godot-sdk-4/assets/93122583/767b9759-57af-4c87-8459-1b9b7d0681ed)
+![322479497-767b9759-57af-4c87-8459-1b9b7d0681ed](https://github.com/user-attachments/assets/2bc8e4d0-fb39-438b-ad34-12ec3eab097b)
 
 # Plugin Installation
 
@@ -22,7 +22,7 @@ Open the folder with your own project. Copy the folder `addons` from this packag
 
 To enable the plugin, open Project > Project Settings at the top of the editor then go the Plugins tab. You should see it in the list of plugins. Click the "On" checkbox to enable the Opera plugin:
 
-![image](https://github.com/opera-gaming/opera-godot-sdk-4/assets/93122583/6b48c7e6-36e6-4f92-93d5-84dfe1c21ba0)
+![322463296-6b48c7e6-36e6-4f92-93d5-84dfe1c21ba0](https://github.com/user-attachments/assets/a88438d2-d6e3-4dd8-8ec9-17f00660f121)
 
 Now you can see the new panel "GxSettings" on the right:
 
@@ -30,7 +30,7 @@ Now you can see the new panel "GxSettings" on the right:
 
 You will see the message box which proposes to reload the project. It is necessary to apply the changes in the export presets. You may agree or make it later manually. To reload the project manually, go to "Project -> Reload Current Project":
 
-![image](https://github.com/opera-gaming/opera-godot-sdk-4/assets/93122583/6bc8c6b0-7235-4c2a-99ec-9a8a51d37784)
+![325669632-6bc8c6b0-7235-4c2a-99ec-9a8a51d37784](https://github.com/user-attachments/assets/3408f679-7a2a-4075-9a18-e942403c842d)
 
 # Uploading a new game to GX.Games
 
@@ -48,7 +48,7 @@ Now you need to export the project. Go to Project -> Export...:
 
 You will see the export window. In the left panel, select "Opera GX" preset:
 
-![image](https://github.com/opera-gaming/opera-godot-sdk-4/assets/93122583/8eb99d43-fa64-4cd4-a47f-5b0f3553ee61)
+![325670308-8eb99d43-fa64-4cd4-a47f-5b0f3553ee61](https://github.com/user-attachments/assets/1fb02a1f-951f-43a9-9d06-79585c5168dc)
 
 If you do not see it, make sure that you reloaded the project after the plugin installation.
 
@@ -86,7 +86,7 @@ The editor silently crashes on opening scene `GxSettings.tscn`. It started after
 
 If you open the project with SDK itself, there could be problems on Mac. If you open it for the first time you may get a ton of errors like this:
 
-![image](https://github.com/opera-gaming/opera-godot-sdk-4/assets/93122583/6a3cd611-e373-4262-8bfc-deaf3ff9e6e4)
+![322476604-6a3cd611-e373-4262-8bfc-deaf3ff9e6e4](https://github.com/user-attachments/assets/2b3b5b4e-f15a-467c-aa0f-8931cdc405f4)
 
 Just restart the editor and the errors will be gone. It does not happen on Windows so I think it is Godot's internal error, not ours.
 
