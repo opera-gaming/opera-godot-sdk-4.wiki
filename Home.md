@@ -82,7 +82,7 @@ The editor silently crashes on opening scene `GxSettings.tscn`. It started after
 
 # Known issues
 
-## Errors on opening the SDK project on Mac
+## Errors on opening a newly downloaded project with enabled plugin
 
 If you open the project with SDK itself, there could be problems on the first start. If you open it for the first time you may get a ton of errors like this that Godot cannot find the types:
 
