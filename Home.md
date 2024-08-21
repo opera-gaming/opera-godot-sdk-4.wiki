@@ -84,11 +84,11 @@ The editor silently crashes on opening scene `GxSettings.tscn`. It started after
 
 ## Errors on opening the SDK project on Mac
 
-If you open the project with SDK itself, there could be problems on Mac. If you open it for the first time you may get a ton of errors like this:
+If you open the project with SDK itself, there could be problems on the first start. If you open it for the first time you may get a ton of errors like this that Godot cannot find the types:
 
 ![322476604-6a3cd611-e373-4262-8bfc-deaf3ff9e6e4](https://github.com/user-attachments/assets/2b3b5b4e-f15a-467c-aa0f-8931cdc405f4)
 
-Just restart the editor and the errors will be gone. It does not happen on Windows so I think it is Godot's internal error, not ours.
+Just restart the editor and the errors will be gone.
 
 ## Browser hotkeys suppressing
 Godot games suppress the most of the hotkeys. But there are two combinations (or maybe more) which are protected from disabling. This is `Ctrl+W` and `Ctrl+Shift+W` which close the tab and the browser correspondingly. There is a way to disable them, but this method requires to show the warning popup which is also not acceptable. So it looks like the only way to disable them is to rearrange these key combinations in the browser itself, and it should be done by the user. As for Opera GX, it is possible to rearrange the hotkeys directly in the browser settings. 
