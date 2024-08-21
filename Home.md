@@ -76,9 +76,9 @@ Note that the most of the settings will be blocked. It is not allowed to change 
 
 Just download this repository, open this project and start working. The repository contains the very basic project for testing. It is a good idea to commit changes in "addons" folder only if it is not absolutely necessary to commit something else. 
 
-If you are on Mac, there could be errors on the first start: https://github.com/opera-gaming/opera-godot-sdk-4/wiki#errors-on-opening-the-sdk-project-on-mac.
+When you pull the project for the first time, there could be errors on the very first start: https://github.com/opera-gaming/opera-godot-sdk-4/wiki#errors-on-opening-the-sdk-project-on-mac.
 
-The editor silently crashes on opening scene `GxSettings.tscn`. It started after I switched from version 4.2.1 to 4.3-dev5, the same happens in 4.3-dev6 as well. If you need to edit this scene, disable the plugin in the project settings. Looks like an editor's bug.
+The editor also may silently crash on opening scene `GxSettings.tscn`. It started after I switched from version 4.2.1 to 4.3-dev5, the same happens in 4.3-dev6 as well. If you need to edit this scene, disable the plugin in the project settings. Looks like an editor's bug.
 
 # Known issues
 
