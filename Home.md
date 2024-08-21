@@ -78,7 +78,7 @@ Just download this repository, open this project and start working. The reposito
 
 When you pull the project for the first time, there could be errors on the very first start: https://github.com/opera-gaming/opera-godot-sdk-4/wiki#errors-on-opening-the-sdk-project-on-mac.
 
-The editor also may silently crash on opening scene `GxSettings.tscn`. It started after I switched from version 4.2.1 to 4.3-dev5, the same happens in 4.3-dev6 as well. If you need to edit this scene, disable the plugin in the project settings. Looks like an editor's bug.
+Also, the editor may silently crash on opening scene `GxSettings.tscn`. It started after I switched from version 4.2.1 to 4.3-dev5, the same happens in 4.3-dev6 as well. If you need to edit this scene, disable the plugin in the project settings. Looks like an editor's bug.
 
 # Known issues
 
