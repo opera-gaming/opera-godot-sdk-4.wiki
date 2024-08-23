@@ -54,7 +54,7 @@ If you do not see it, make sure that you reloaded the project after the plugin i
 
 Press "Export Project". You will need to enter the name of the main page file. Please verify that it is `index.html`. A main file with another name is not correct and such a bundle will be declined before uploading.
 
-![278676361-5cc50b3f-4d29-4343-9163-1756d052d2b5](https://github.com/user-attachments/assets/91c705ef-985b-4b29-a5dc-c7163fd10233)
+![357382891-91c705ef-985b-4b29-a5dc-c7163fd10233](https://github.com/user-attachments/assets/e0366d89-92c2-4c81-9344-ff07cf2ba47b)
 
 Press "Save". Godot will build your project for Web. If it is successful you will be prompted to upload it to GX.Games. Press OK:
 
