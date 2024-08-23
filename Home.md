@@ -26,7 +26,7 @@ To enable the plugin, open Project > Project Settings at the top of the editor t
 
 Now you can see the new panel "GxSettings" on the right:
 
-![278670972-a70f30ba-f1f5-4a3d-bd72-f9d8f6d0d369](https://github.com/user-attachments/assets/7d88ec26-2072-4fa5-b582-704899b9150a)
+![357382318-7d88ec26-2072-4fa5-b582-704899b9150a](https://github.com/user-attachments/assets/d7ff1c86-eb1f-4292-9858-e6d6c9340ff3)
 
 You will see the message box which proposes to reload the project. It is necessary to apply the changes in the export presets. You may agree or make it later manually. To reload the project manually, go to "Project -> Reload Current Project":
 
