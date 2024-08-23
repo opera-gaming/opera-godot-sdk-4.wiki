@@ -70,7 +70,7 @@ The process is similar. But before exporting the project you need to select it f
 
 Note that the most of the settings will be blocked. It is not allowed to change the game's parameters from the game editor (e.g., name, group etc). But it may be done in the browser. You can click "Edit game on Opera" to go to the game's settings page:
 
-![278679177-c7940e6e-2597-4c66-8241-5a3cc4538788](https://github.com/user-attachments/assets/01b94b85-5630-4abf-ab33-a6947b276754)
+![357383637-01b94b85-5630-4abf-ab33-a6947b276754](https://github.com/user-attachments/assets/cc4151d0-f3e1-473c-994c-b0ca524dee90)
 
 # Notes for the plugin developers
 
