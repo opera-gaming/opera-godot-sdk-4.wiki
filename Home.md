@@ -18,7 +18,7 @@ Download this repository.
 
 Open the folder with your own project. Copy the folder `addons` from this package into your project. If you already use other packages you should copy the folder `addons\opera_sdk` into the folder `addons` inside your own project:
 
-![278663729-28ace52e-fb2d-40ab-9af0-d4afac99f11c](https://github.com/user-attachments/assets/af0439f9-782b-4382-8289-9a8c018bf479)
+![357381796-af0439f9-782b-4382-8289-9a8c018bf479](https://github.com/user-attachments/assets/fe3c54b5-bb03-49a6-8766-f1f56e454893)
 
 To enable the plugin, open Project > Project Settings at the top of the editor then go the Plugins tab. You should see it in the list of plugins. Click the "On" checkbox to enable the Opera plugin:
 
