@@ -58,7 +58,7 @@ Press "Export Project". You will need to enter the name of the main page file. P
 
 Press "Save". Godot will build your project for Web. If it is successful you will be prompted to upload it to GX.Games. Press OK:
 
-![278677372-31b1725b-72dc-4b5d-889b-2aca205d25cd](https://github.com/user-attachments/assets/fa090530-1f91-4f27-a199-ab4c13407da4)
+![357383138-fa090530-1f91-4f27-a199-ab4c13407da4](https://github.com/user-attachments/assets/dfbc0d7b-035e-4145-b9e2-81fcf1493fe3)
 
 You will be informed by the message box whether the uploading was successful or failed. If it failed, the errors will be logged in the console.
 
