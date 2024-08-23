@@ -66,7 +66,7 @@ You will be informed by the message box whether the uploading was successful or 
 
 The process is similar. But before exporting the project you need to select it from the "Select Game" dropdown list in GXSettings tab:
 
-![278678675-5aa81853-e53b-41d3-bb3c-0297170ebf8f](https://github.com/user-attachments/assets/d5078412-455b-46ba-acbb-b70f1b5b0f80)
+![357383305-d5078412-455b-46ba-acbb-b70f1b5b0f80](https://github.com/user-attachments/assets/5cf71f46-a588-49de-bae1-ab56b2f6056c)
 
 Note that the most of the settings will be blocked. It is not allowed to change the game's parameters from the game editor (e.g., name, group etc). But it may be done in the browser. You can click "Edit game on Opera" to go to the game's settings page:
 
