@@ -44,7 +44,7 @@ _Optional step:_ you may press "Register on GX.Games". It will only register the
 
 Now you need to export the project. Go to Project -> Export...:
 
-![278675338-4c8de7f7-0809-4ee0-ae85-5a96abe39641](https://github.com/user-attachments/assets/493c0511-94c5-47f5-b00c-03225c425cca)
+![357382711-493c0511-94c5-47f5-b00c-03225c425cca](https://github.com/user-attachments/assets/b10293e9-8a3d-48fb-bbc0-4a487daf90b9)
 
 You will see the export window. In the left panel, select "Opera GX" preset:
 
