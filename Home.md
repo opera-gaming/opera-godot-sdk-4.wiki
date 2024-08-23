@@ -38,7 +38,7 @@ You need to authorize on GX.Games to fetch all the data from the cloud. Click "U
 
 Let's upload your project as the new game. First, enter the name in the field "Game Name". Then, select the group which will own your game. You may select it from the dropdown list "Select Group":
 
-![278673332-d3efa202-9ab6-4f8f-8919-5b55860c69cf](https://github.com/user-attachments/assets/43da07be-7b93-4e5d-89e5-49780f586c98)
+![357382505-43da07be-7b93-4e5d-89e5-49780f586c98](https://github.com/user-attachments/assets/b105615f-52bf-4c9e-bcd6-b32f5aac7e09)
 
 _Optional step:_ you may press "Register on GX.Games". It will only register the game without uploading the bundle to the cloud. It's not necessary because it will be done automatically during the next steps.
 
