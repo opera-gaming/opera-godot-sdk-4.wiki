@@ -12,6 +12,8 @@ Install and open Godot. Go to "Editor -> Manage Export Templates". Keep the defa
 
 ![322479497-767b9759-57af-4c87-8459-1b9b7d0681ed](https://github.com/user-attachments/assets/2bc8e4d0-fb39-438b-ad34-12ec3eab097b)
 
+This step is necessary, otherwise you would not be able to build a project and would get an error about missing error templates.
+
 # Plugin Installation
 
 Download this repository.
