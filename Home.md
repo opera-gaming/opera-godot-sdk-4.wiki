@@ -74,6 +74,34 @@ Note that the most of the settings will be blocked. It is not allowed to change 
 
 ![357383637-01b94b85-5630-4abf-ab33-a6947b276754](https://github.com/user-attachments/assets/cc4151d0-f3e1-473c-994c-b0ca524dee90)
 
+# Uploading a game to GX.Games as a zip-archive
+
+There is an option to pack a game into a .zip archive and to upload it via the web interface of [the dev portal](https://dev.gx.games/games), without the need to authorize in Godot. Please note that you still need to use this SDK to prepare the archive by following the steps below. A standard HTML5 build is not compatible with GX Games.
+
+First, you need to export the project. Go to Project -> Export...:
+
+![357382711-493c0511-94c5-47f5-b00c-03225c425cca](https://github.com/user-attachments/assets/b10293e9-8a3d-48fb-bbc0-4a487daf90b9)
+
+You will see the export window. In the left panel, select "Opera GX" preset:
+
+![325670308-8eb99d43-fa64-4cd4-a47f-5b0f3553ee61](https://github.com/user-attachments/assets/1fb02a1f-951f-43a9-9d06-79585c5168dc)
+
+If you do not see it, make sure that you reloaded the project after the plugin installation.
+
+Press "Export Project". You will need to enter the name of the main page file. Please verify that it is `index.html`. A main file with another name is not correct and such a bundle will be declined before uploading.
+
+![357382891-91c705ef-985b-4b29-a5dc-c7163fd10233](https://github.com/user-attachments/assets/e0366d89-92c2-4c81-9344-ff07cf2ba47b)
+
+Press "Save". Godot will build your project for Web. If it is successful you will be prompted to upload it to GX.Games. Press Cancel (we'll use the web interface instead):
+
+![357383138-fa090530-1f91-4f27-a199-ab4c13407da4](https://github.com/user-attachments/assets/dfbc0d7b-035e-4145-b9e2-81fcf1493fe3)
+
+Navigate to the folder you selected previously for the exported project.
+
+Create a zip archive and upload it to the dev portal. Please make sure that the new zip archive contains the file index.html in its root, not in the subfolder!
+
+Navigate to [the dev portal](https://dev.gx.games/games), create a page for your game if it does not exist yet and upload the archive.
+
 # Notes for the plugin developers
 
 Just download this repository, open this project and start working. The repository contains the very basic project for testing. It is a good idea to commit changes in "addons" folder only if it is not absolutely necessary to commit something else. 
